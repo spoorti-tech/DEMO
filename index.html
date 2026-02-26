@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Crumb | Home Bakery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Sweet <span>Crumb</span></a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Baked with Love, <br>Fresh from Home.</h1>
+                <p>Bringing artisanal pastries, sourdough bread, and custom cakes directly from our kitchen to your table.</p>
+                <a href="#menu" class="btn btn-primary">Our Menu</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <div class="container about-container">
+                <div class="about-image">
+                    <img src="assets/bakery_owner.jpg" alt="The Baker" id="baker-img">
+                </div>
+                <div class="about-text">
+                    <h2>Our Story</h2>
+                    <p>Welcome to <strong>Sweet Crumb</strong>! What started as a small weekend hobby has blossomed into a full-time passion. Every loaf, cookie, and cake is crafted with high-quality, organic ingredients right in our home kitchen.</p>
+                    <p>We believe in the power of real food. No preservatives, no shortcuts—just traditional baking methods and a whole lot of love.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="menu section-padding">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Freshly Baked Menu</h2>
+                    <p>Order fresh pastries and bread. Pickup on weekends only!</p>
+                </div>
+                
+                <div class="menu-grid">
+                    <!-- Item 1 -->
+                    <div class="menu-item">
+                        <div class="item-img croissant-img"></div>
+                        <div class="item-info">
+                            <h3>Butter Croissant</h3>
+                            <p>Flaky, buttery, and perfectly golden on the outside.</p>
+                            <span class="price">$4.00</span>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="menu-item">
+                        <div class="item-img sourdough-img"></div>
+                        <div class="item-info">
+                            <h3>Artisan Sourdough</h3>
+                            <p>Naturally leavened with a crispy crust and chewy crumb.</p>
+                            <span class="price">$8.50</span>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="menu-item">
+                        <div class="item-img cake-img"></div>
+                        <div class="item-info">
+                            <h3>Custom Celebration Cake</h3>
+                            <p>Personalized cakes for birthdays, weddings, or any special occasion.</p>
+                            <span class="price">From $45</span>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="menu-item">
+                        <div class="item-img cookie-img"></div>
+                        <div class="item-info">
+                            <h3>Sea Salt Chocolate Chip</h3>
+                            <p>Chewy center, crispy edges, and high-quality dark chocolate.</p>
+                            <span class="price">$3.50</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2>Place an Order</h2>
+                    <p>Since we are a small home bakery, we operate on a pre-order basis. Reach out to secure your batch!</p>
+                    <ul class="info-list">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Baker Street, Sweetville</li>
+                        <li><i class="fas fa-envelope"></i> hello@sweetcrumb.com</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                    </ul>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="5" placeholder="What would you like to order?" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">Sweet <span>Crumb</span></div>
+            <div class="socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+            </div>
+            <p>&copy; 2024 Sweet Crumb Home Bakery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
